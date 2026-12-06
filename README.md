@@ -7,7 +7,7 @@
   </p>
   <p>
     <strong>CSC 476 (Research Methods in Computer Science) &middot; Group 22 (2025/2026 Session)</strong><br />
-    Department of Computer Science, Faculty of Science, University of Ibadan
+    Department of Computer Science, Faculty of Computing, University of Ibadan
   </p>
   <p>
     <strong>Live Website:</strong> <a href="https://ui-ventures-retail-crm.vercel.app/login/">https://ui-ventures-retail-crm.vercel.app/login/</a>
